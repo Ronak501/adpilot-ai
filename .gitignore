@@ -1,0 +1,41 @@
+# Secrets and local configuration
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+*credential*
+*secret*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.token
+.netrc
+.npmrc
+*.local
+.aws/
+.ssh/
+# Challenge data, traces and local artifacts
+dataset/
+Portal/
+.adpilot/
+agent-trace/
+code/evaluation/
+*.sqlite*
+*.db
+*.csv
+*.zip
+*.jsonl
+*.log
+log.txt
+# Environments and IDEs
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.idea/
+.vscode/
